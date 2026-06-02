@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+body{
+  font-family: "Montserrat", sans-serif;
+}
+
+h1{
+  font-family: "Great Vibes", cursive;
+}
+
+@keyframes float{
+  0%, 100% { transform: translateY(0);}
+}
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+.font-great{
+  font-family: "Great Vibes", cursive;
+}
+
+*{scroll-behavior: smooth;}
