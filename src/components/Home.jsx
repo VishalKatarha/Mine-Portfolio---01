@@ -14,7 +14,7 @@ const Home = () => {
         } className='mt-5 md:md-10 text-white py-2 px-3 text-sm md:text-lg md:px-4 hover:opacity-85 duration-300 hover:scale-105 font-semibold rounded-3xl bg-[#465697] shadow-2xl hover:text-yellow-300 cursor-pointer'>Say Hello</button>
 
       </div>
-      <div className='flex items-center justify-between px-10     ml-auto'><img className='mt-5 md:w-72 md:h-72 w-135 h-37 rounded-full object-cover shadow-[-5px_15px_30px_rgba(0,0,0,0.3)] hover:scale-105 transition-transform duration-300' src={avatarImg} alt="Vishal" />
+      <div className='flex items-center justify-between px-10     ml-auto'><img className='mt-5 md:w-72 md:h-72 w-67 h-23 rounded-full object-cover shadow-[-5px_15px_30px_rgba(0,0,0,0.3)] hover:scale-105 transition-transform duration-300' src={avatarImg} alt="Vishal" />
       </div>
     </div>
   )

@@ -21,7 +21,7 @@ const Expirence = () => {
 
         <div className='flex flex-wrap items-center justify-around'>
 
-            <div className='mt-12 ml-8 md:ml-0 flex flex-wrap md:w-2/5 gap-8 md:p-12 py-10'>
+            <div className='mt-12 ml-12 md:ml-0 flex flex-wrap md:w-2/5 gap-8 md:p-12 py-10'>
 
                 <span className='p-4 bg-zinc-950 flex items-center rounded-2xl hover:scale-110 transition-transform duration-300'>
                     <img src={htmlLogo} alt="HTML" className='w-15 h-15' />
